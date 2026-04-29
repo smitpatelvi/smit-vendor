@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <link rel="shortcut icon" href="front/images/favicon.ico" type="image/x-icon" />
+    <title>RaWahi</title>
+    <link rel="stylesheet" href="front/css/bootstrap.min.css">
+    <link rel="stylesheet" href="front/css/all.min.css">
+    <link rel="stylesheet" href="front/css/slick.css">
+    <link rel="stylesheet" href="front/css/slick-theme.css">
+    <link rel="stylesheet" href="front/css/style.css">
+    <link rel="stylesheet" href="front/css/style-rtl.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700;800&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+  </head>
+  <body dir="rtl">
+    <header class="header">
+      <div class="header-top">
+        <div class="container">
+          <div class="d-flex align-items-center justify-content-end">
+            <ul class="navbar-nav">
+              <li class="nav-item">
+                <a class="nav-link" href="javascript:void(0);">About Rawahi</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="javascript:void(0);">Help Center</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="javascript:void(0);">FAQ</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="javascript:void(0);" id="langDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Arabic</a>
+                <div class="dropdown-menu" aria-labelledby="langDropdown">
+                  <a class="dropdown-item" href="/mall.html">English</a>
+                  <a class="dropdown-item" href="/mall-rtl.html">Arabic</a>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <nav class="navbar navbar-expand-lg navbar-light">
+        <div class="container">
+          <a class="navbar-logo" href="/"><img src="front/images/logo.png" alt=""></a>
+          <ul class="navbar-nav d-lg-none">
+            <li class="nav-item nav-item-icon">
+              <a class="nav-link" href="javascript:void(0);"><svg class="icon"><use xlink:href="front/images/nav-icons.svg#icon-search" /></svg></a>
+            </li>
+            <li class="nav-item nav-item-icon dropdown">
+              <a class="nav-link dropdown-toggle" href="javascript:void(0);" id="userDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><svg class="icon"><use xlink:href="front/images/nav-icons.svg#icon-user" /></svg></a>
+              <div class="dropdown-menu" aria-labelledby="userDropdown">
+                <a class="dropdown-item" href="/my-profile-rtl.html">My Profile</a>
+                <a class="dropdown-item" href="/change-password-rtl.html">Change Password</a>
+                <a class="dropdown-item" href="javascript:void(0);">Notifications</a>
+                <a class="dropdown-item" href="javascript:void(0);">Wishlist</a>
+                <a class="dropdown-item" href="javascript:void(0);">My Orders</a>
+                <a class="dropdown-item" href="javascript:void(0);">My Coupons</a>
+                <a class="dropdown-item" href="javascript:void(0);">My Deals</a>
+                <a class="dropdown-item" href="javascript:void(0);">Payment Settings</a>
+                <a class="dropdown-item" href="/sign-in-rtl.html">Sign Out</a>
+              </div>
+            </li>
+            <li class="nav-item nav-item-icon">
+              <a class="nav-link" href="javascript:void(0);"><svg class="icon"><use xlink:href="front/images/nav-icons.svg#icon-cart" /></svg></a>
+            </li>
+          </ul>
+          <button class="navbar-toggler collapsed" type="button" data-toggle="collapse" data-target="#navbarToggleContent" aria-controls="navbarToggleContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="navbarToggleContent">
+            <ul class="navbar-nav">
+              <li class="nav-item">
+                <a class="nav-link" href="/discover-rtl.html">Discover</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="/nearby-rtl.html">Nearby</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="/deals-rtl.html">Deals</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="/stores-rtl.html">Stores</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="/services-rtl.html">Services</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="/malls-rtl.html">Malls</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="/restaurants-rtl.html">Food</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="/jobs-rtl.html">Jobs</a>
+              </li>
+              <li class="nav-item nav-item-icon first d-none d-lg-inline-block">
+                <a class="nav-link" href="javascript:void(0);"><svg class="icon"><use xlink:href="front/images/nav-icons.svg#icon-search" /></svg></a>
+              </li>
+              <li class="nav-item nav-item-icon dropdown d-none d-lg-inline-block">
+                <a class="nav-link dropdown-toggle" href="javascript:void(0);" id="userDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><svg class="icon"><use xlink:href="front/images/nav-icons.svg#icon-user" /></svg></a>
+                <div class="dropdown-menu" aria-labelledby="userDropdown">
+                  <a class="dropdown-item" href="/my-profile-rtl.html">My Profile</a>
+                  <a class="dropdown-item" href="/change-password-rtl.html">Change Password</a>
+                  <a class="dropdown-item" href="javascript:void(0);">Notifications</a>
+                  <a class="dropdown-item" href="javascript:void(0);">Wishlist</a>
+                  <a class="dropdown-item" href="javascript:void(0);">My Orders</a>
+                  <a class="dropdown-item" href="javascript:void(0);">My Coupons</a>
+                  <a class="dropdown-item" href="javascript:void(0);">My Deals</a>
+                  <a class="dropdown-item" href="javascript:void(0);">Payment Settings</a>
+                  <a class="dropdown-item" href="/sign-in-rtl.html">Sign Out</a>
+                </div>
+              </li>
+              <li class="nav-item nav-item-icon d-none d-lg-inline-block">
+                <a class="nav-link" href="javascript:void(0);"><svg class="icon"><use xlink:href="front/images/nav-icons.svg#icon-cart" /></svg></a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="main-content" role="main">
+      <section class="section-breadcrumb">
+        <div class="container">
+          <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a href="/index-rtl.html">Home</a></li>
+            <li class="breadcrumb-item"><a href="/services-rtl.html">Services</a></li>
+            <li class="breadcrumb-item active" aria-current="page">AURA Saudi</li>
+          </ol>
+        </div>
+      </section>
+      <section class="section-services-single section-page">
+        <div class="container">
+          <div class="row">
+            <div class="col-12 col-md-8 col-lg-9">
+              <div class="pd-header pt-0">
+                <div class="item-title h3 text-n mb-0 mb-md-2 pb-md-1">Majid Al Futtaim<div class="text-14g mt-2">About Majid Al Futtaim</div></div>
+                <div class="pd-icons">
+                  <a href="javascript:void(0);" class="icon-fav fav-js"><svg class="icon"><use xlink:href="front/images/sprite-icons.svg#icon-fav" /></svg></a>
+                  <a href="javascript:void(0);" class="icon-share"><svg class="icon"><use xlink:href="front/images/sprite-icons.svg#icon-share" /></svg></a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="row">
+            <div class="col-12 col-md-8 col-xl-9">
+              <div class="single-slider-for slider-loading">
+                <div>
+                  <div class="item-image">
+                    <img src="front/images/mall-single-1.png" alt="">
+                  </div>
+                </div>
+                <div>
+                  <div class="item-image">
+                    <img src="front/images/mall-single-2.png" alt="">
+                  </div>
+                </div>
+              </div>
+              <div class="single-slider-nav slider-gap-5 slider-loading mb-4 mb-md-5">
+                <div>
+                  <div class="item-image">
+                    <img src="front/images/mall-single-1.png" alt="">
+                  </div>
+                </div>
+                <div>
+                  <div class="item-image">
+                    <img src="front/images/mall-single-2.png" alt="">
+                  </div>
+                </div>
+              </div>
+
+              <div class="h6 text-s mb-4">Stores</div>
+              <div class="row pb-2">
+                <div class="col-12 col-sm-6 col-xl-4">
+                  <div class="form-group mb-3 mb-md-4 form-group-select">
+                    <label>Explore by category</label>
+                    <select class="custom-select">
+                      <option selected="">All</option>
+                      <option>Amazon</option>
+                      <option>Noon KSA</option>
+                      <option>Souq KSA</option>
+                      <option>NAMSHI KSA</option>
+                    </select>
+                  </div>
+                </div>
+                <div class="col-12 col-sm-6 col-xl-4">
+                  <div class="form-group mb-3 mb-md-4">
+                    <label>Search</label>
+                    <input class="form-control fci-right fc-search" type="text" name="search-store" placeholder="Search for store">
+                  </div>
+                </div>
+              </div>
+              <div class="row mx-n2 row-cols-2 row-cols-sm-3 row-cols-lg-4 row-cols-xl-5">
+                <div class="col px-2">
+                  <a class="items-cat items-mall-stores" href="/mall-store.html">
+                    <div class="item-image"><img src="front/images/store-single-1.png" alt="" /></div>
+                    <div class="item-body">
+                      <div class="item-name h6">Max Fashion KSA</div>
+                      <div class="rating-16 items-13">
+                        <div class="rating-grey">
+                          <div class="rating-active" style="width: 40%;"></div>
+                        </div>
+                        <div class="rating-value">2.3</div>
+                      </div>
+                    </div>
+                  </a>
+                </div>
+                <div class="col px-2">
+                  <a class="items-cat items-mall-stores" href="/mall-store.html">
+                    <div class="item-image"><img src="front/images/store-single-2.png" alt="" /></div>
+                    <div class="item-body">
+                      <div class="item-name h6">Centrepoint</div>
+                      <div class="rating-16 items-13">
+                        <div class="rating-grey">
+                          <div class="rating-active" style="width: 60%;"></div>
+                        </div>
+                        <div class="rating-value">3.9</div>
+                      </div>
+                    </div>
+                  </a>
+                </div>
+                <div class="col px-2">
+                  <a class="items-cat items-mall-stores" href="/mall-store.html">
+                    <div class="item-image"><img src="front/images/store-single-3.png" alt="" /></div>
+                    <div class="item-body">
+                      <div class="item-name h6">Victoria’s Secret</div>
+                      <div class="rating-16 items-13">
+                        <div class="rating-grey">
+                          <div class="rating-active" style="width: 40%;"></div>
+                        </div>
+                        <div class="rating-value">2.3</div>
+                      </div>
+                    </div>
+                  </a>
+                </div>
+                <div class="col px-2">
+                  <a class="items-cat items-mall-stores" href="/mall-store.html">
+                    <div class="item-image"><img src="front/images/store-single-4.png" alt="" /></div>
+                    <div class="item-body">
+                      <div class="item-name h6">SACO</div>
+                      <div class="rating-16 items-13">
+                        <div class="rating-grey">
+                          <div class="rating-active" style="width: 60%;"></div>
+                        </div>
+                        <div class="rating-value">3.9</div>
+                      </div>
+                    </div>
+                  </a>
+                </div>
+                <div class="col px-2">
+                  <a class="items-cat items-mall-stores" href="/mall-store.html">
+                    <div class="item-image"><img src="front/images/store-single-5.png" alt="" /></div>
+                    <div class="item-body">
+                      <div class="item-name h6">ZARA</div>
+                      <div class="rating-16 items-13">
+                        <div class="rating-grey">
+                          <div class="rating-active" style="width: 60%;"></div>
+                        </div>
+                        <div class="rating-value">3.9</div>
+                      </div>
+                    </div>
+                  </a>
+                </div>
+                <div class="col px-2">
+                  <a class="items-cat items-mall-stores" href="/mall-store.html">
+                    <div class="item-image"><img src="front/images/store-single-1.png" alt="" /></div>
+                    <div class="item-body">
+                      <div class="item-name h6">Max Fashion KSA</div>
+                      <div class="rating-16 items-13">
+                        <div class="rating-grey">
+                          <div class="rating-active" style="width: 40%;"></div>
+                        </div>
+                        <div class="rating-value">2.3</div>
+                      </div>
+                    </div>
+                  </a>
+                </div>
+                <div class="col px-2">
+                  <a class="items-cat items-mall-stores" href="/mall-store.html">
+                    <div class="item-image"><img src="front/images/store-single-2.png" alt="" /></div>
+                    <div class="item-body">
+                      <div class="item-name h6">Centrepoint</div>
+                      <div class="rating-16 items-13">
+                        <div class="rating-grey">
+                          <div class="rating-active" style="width: 60%;"></div>
+                        </div>
+                        <div class="rating-value">3.9</div>
+                      </div>
+                    </div>
+                  </a>
+                </div>
+                <div class="col px-2">
+                  <a class="items-cat items-mall-stores" href="/mall-store.html">
+                    <div class="item-image"><img src="front/images/store-single-3.png" alt="" /></div>
+                    <div class="item-body">
+                      <div class="item-name h6">Victoria’s Secret</div>
+                      <div class="rating-16 items-13">
+                        <div class="rating-grey">
+                          <div class="rating-active" style="width: 40%;"></div>
+                        </div>
+                        <div class="rating-value">2.3</div>
+                      </div>
+                    </div>
+                  </a>
+                </div>
+                <div class="col px-2">
+                  <a class="items-cat items-mall-stores" href="/mall-store.html">
+                    <div class="item-image"><img src="front/images/store-single-4.png" alt="" /></div>
+                    <div class="item-body">
+                      <div class="item-name h6">SACO</div>
+                      <div class="rating-16 items-13">
+                        <div class="rating-grey">
+                          <div class="rating-active" style="width: 60%;"></div>
+                        </div>
+                        <div class="rating-value">3.9</div>
+                      </div>
+                    </div>
+                  </a>
+                </div>
+                <div class="col px-2">
+                  <a class="items-cat items-mall-stores" href="/mall-store.html">
+                    <div class="item-image"><img src="front/images/store-single-5.png" alt="" /></div>
+                    <div class="item-body">
+                      <div class="item-name h6">ZARA</div>
+                      <div class="rating-16 items-13">
+                        <div class="rating-grey">
+                          <div class="rating-active" style="width: 60%;"></div>
+                        </div>
+                        <div class="rating-value">3.9</div>
+                      </div>
+                    </div>
+                  </a>
+                </div>
+                <div class="col px-2">
+                  <a class="items-cat items-mall-stores" href="/mall-store.html">
+                    <div class="item-image"><img src="front/images/store-single-1.png" alt="" /></div>
+                    <div class="item-body">
+                      <div class="item-name h6">Max Fashion KSA</div>
+                      <div class="rating-16 items-13">
+                        <div class="rating-grey">
+                          <div class="rating-active" style="width: 40%;"></div>
+                        </div>
+                        <div class="rating-value">2.3</div>
+                      </div>
+                    </div>
+                  </a>
+                </div>
+                <div class="col px-2">
+                  <a class="items-cat items-mall-stores" href="/mall-store.html">
+                    <div class="item-image"><img src="front/images/store-single-2.png" alt="" /></div>
+                    <div class="item-body">
+                      <div class="item-name h6">Centrepoint</div>
+                      <div class="rating-16 items-13">
+                        <div class="rating-grey">
+                          <div class="rating-active" style="width: 60%;"></div>
+                        </div>
+                        <div class="rating-value">3.9</div>
+                      </div>
+                    </div>
+                  </a>
+                </div>
+                <div class="col px-2">
+                  <a class="items-cat items-mall-stores" href="/mall-store.html">
+                    <div class="item-image"><img src="front/images/store-single-3.png" alt="" /></div>
+                    <div class="item-body">
+                      <div class="item-name h6">Victoria’s Secret</div>
+                      <div class="rating-16 items-13">
+                        <div class="rating-grey">
+                          <div class="rating-active" style="width: 40%;"></div>
+                        </div>
+                        <div class="rating-value">2.3</div>
+                      </div>
+                    </div>
+                  </a>
+                </div>
+                <div class="col px-2">
+                  <a class="items-cat items-mall-stores" href="/mall-store.html">
+                    <div class="item-image"><img src="front/images/store-single-4.png" alt="" /></div>
+                    <div class="item-body">
+                      <div class="item-name h6">SACO</div>
+                      <div class="rating-16 items-13">
+                        <div class="rating-grey">
+                          <div class="rating-active" style="width: 60%;"></div>
+                        </div>
+                        <div class="rating-value">3.9</div>
+                      </div>
+                    </div>
+                  </a>
+                </div>
+                <div class="col px-2">
+                  <a class="items-cat items-mall-stores" href="/mall-store.html">
+                    <div class="item-image"><img src="front/images/store-single-5.png" alt="" /></div>
+                    <div class="item-body">
+                      <div class="item-name h6">ZARA</div>
+                      <div class="rating-16 items-13">
+                        <div class="rating-grey">
+                          <div class="rating-active" style="width: 60%;"></div>
+                        </div>
+                        <div class="rating-value">3.9</div>
+                      </div>
+                    </div>
+                  </a>
+                </div>
+                <div class="col px-2">
+                  <a class="items-cat items-mall-stores" href="/mall-store.html">
+                    <div class="item-image"><img src="front/images/store-single-1.png" alt="" /></div>
+                    <div class="item-body">
+                      <div class="item-name h6">Max Fashion KSA</div>
+                      <div class="rating-16 items-13">
+                        <div class="rating-grey">
+                          <div class="rating-active" style="width: 40%;"></div>
+                        </div>
+                        <div class="rating-value">2.3</div>
+                      </div>
+                    </div>
+                  </a>
+                </div>
+                <div class="col px-2">
+                  <a class="items-cat items-mall-stores" href="/mall-store.html">
+                    <div class="item-image"><img src="front/images/store-single-2.png" alt="" /></div>
+                    <div class="item-body">
+                      <div class="item-name h6">Centrepoint</div>
+                      <div class="rating-16 items-13">
+                        <div class="rating-grey">
+                          <div class="rating-active" style="width: 60%;"></div>
+                        </div>
+                        <div class="rating-value">3.9</div>
+                      </div>
+                    </div>
+                  </a>
+                </div>
+                <div class="col px-2">
+                  <a class="items-cat items-mall-stores" href="/mall-store.html">
+                    <div class="item-image"><img src="front/images/store-single-3.png" alt="" /></div>
+                    <div class="item-body">
+                      <div class="item-name h6">Victoria’s Secret</div>
+                      <div class="rating-16 items-13">
+                        <div class="rating-grey">
+                          <div class="rating-active" style="width: 40%;"></div>
+                        </div>
+                        <div class="rating-value">2.3</div>
+                      </div>
+                    </div>
+                  </a>
+                </div>
+                <div class="col px-2">
+                  <a class="items-cat items-mall-stores" href="/mall-store.html">
+                    <div class="item-image"><img src="front/images/store-single-4.png" alt="" /></div>
+                    <div class="item-body">
+                      <div class="item-name h6">SACO</div>
+                      <div class="rating-16 items-13">
+                        <div class="rating-grey">
+                          <div class="rating-active" style="width: 60%;"></div>
+                        </div>
+                        <div class="rating-value">3.9</div>
+                      </div>
+                    </div>
+                  </a>
+                </div>
+                <div class="col px-2">
+                  <a class="items-cat items-mall-stores" href="/mall-store.html">
+                    <div class="item-image"><img src="front/images/store-single-5.png" alt="" /></div>
+                    <div class="item-body">
+                      <div class="item-name h6">ZARA</div>
+                      <div class="rating-16 items-13">
+                        <div class="rating-grey">
+                          <div class="rating-active" style="width: 60%;"></div>
+                        </div>
+                        <div class="rating-value">3.9</div>
+                      </div>
+                    </div>
+                  </a>
+                </div>
+              </div>
+              <div class="pt-3 pt-md-4">
+                <ul class="paging center">
+                  <li class="item-li"><a class="item-prev disabled" href="#">Prev</a></li>
+                  <li class="item-li"><a class="item-link active" href="#">1</a></li>
+                  <li class="item-li"><a class="item-link" href="#">2</a></li>
+                  <li class="item-li"><a class="item-link" href="#">3</a></li>
+                  <li class="item-li"><a class="item-link" href="#">4</a></li>
+                  <li class="item-li"><a class="item-link" href="#">5</a></li>
+                  <li class="item-li"><a class="item-next" href="#">Next</a></li>
+                </ul>
+              </div>
+            </div>
+            <div class="col-12 col-md-4 col-xl-3 pt-4 pt-md-0">
+              <div class="h6 text-s pb-1 mt-md-n2">Location on Map</div>
+              <div class="item-image-view mb-4">
+                <img src="front/images/map-about.png" alt="">
+              </div>
+              <div class="h6 text-s pt-md-3">Similar Items</div>
+              <div class="items-similar">
+                <div class="item-image"><img src="front/images/malls-1.png" alt=""></div>
+                <div class="item-name">Saudi Mall</div>
+              </div>
+              <div class="items-similar">
+                <div class="item-image"><img src="front/images/malls-3.png" alt=""></div>
+                <div class="item-name">Marina Mall</div>
+              </div>
+              <div class="items-similar">
+                <div class="item-image"><img src="front/images/malls-4.png" alt=""></div>
+                <div class="item-name">Othaim Mall</div>
+              </div>
+              <div class="items-similar">
+                <div class="item-image"><img src="front/images/malls-6.png" alt=""></div>
+                <div class="item-name">Macca Mall</div>
+              </div>
+              <div class="items-similar">
+                <div class="item-image"><img src="front/images/malls-1.png" alt=""></div>
+                <div class="item-name">Saudi Mall</div>
+              </div>
+              <div class="items-similar">
+                <div class="item-image"><img src="front/images/malls-3.png" alt=""></div>
+                <div class="item-name">Marina Mall</div>
+              </div>
+              <div class="items-similar">
+                <div class="item-image"><img src="front/images/malls-4.png" alt=""></div>
+                <div class="item-name">Othaim Mall</div>
+              </div>
+              <div class="items-similar">
+                <div class="item-image"><img src="front/images/malls-6.png" alt=""></div>
+                <div class="item-name">Macca Mall</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-subscribe">
+          <div class="row justify-content-center">
+            <div class="col-11 col-sm-10 col-xl-8">
+              <div class="h2 text-center">Get special offers in your inbox</div>
+              <div class="form-group">
+                <input type="text" class="form-control" name="subscribe_email" placeholder="Enter your email address here" />
+                <button type="button" class="btn btn-primary">SUBSCRIBE</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-top">
+        <div class="container">
+          <div class="row">
+            <div class="col-12 col-lg-4 pb-4 pb-lg-0">
+              <div class="f-about">
+                <div class="f-title">Rawahi</div>
+                <p>Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore.</p>
+                <a href="#">Read more about us</a>
+              </div>
+            </div>
+            <div class="col-6 col-md-3 col-lg-2 pb-4 pb-md-0">
+              <div class="customer-services">
+                <div class="f-title">Customer Services</div>
+                <ul>
+                  <li><a href="#">Privacy Policy</a></li>
+                  <li><a href="#">Terms of services</a></li>
+                  <li><a href="#">FAQ</a></li>
+                  <li><a href="#">Help Center</a></li>
+                </ul>
+              </div>
+            </div>
+            <div class="col-6 col-md-3 col-lg-2 px-xl-4 pb-4 pb-md-0">
+              <div class="quick-links">
+                <div class="f-title">Quick Links</div>
+                <ul>
+                  <li><a href="#">Discover</a></li>
+                  <li><a href="#">Nearby</a></li>
+                  <li><a href="#">Deals</a></li>
+                  <li><a href="#">Stores</a></li>
+                  <li><a href="#">Malls</a></li>
+                  <li><a href="#">Services</a></li>
+                  <li><a href="#">Food</a></li>
+                  <li><a href="#">Jobs</a></li>
+                </ul>
+              </div>
+            </div>
+            <div class="col-6 col-md-3 col-lg-2">
+              <div class="follow-us">
+                <div class="f-title">Follow us</div>
+                <ul>
+                  <li><a href="#"><i class="fab fa-facebook-f"></i> Facebook</a></li>
+                  <li><a href="#"><i class="fab fa-twitter"></i> Twitter</a></li>
+                  <li><a href="#"><i class="fab fa-instagram"></i> Instagram</a></li>
+                  <li><a href="#"><i class="fab fa-linkedin-in"></i> LinkedIn</a></li>
+                </ul>
+              </div>
+            </div>
+            <div class="col-6 col-md-3 col-lg-2">
+              <div class="get-app">
+                <div class="f-title">Get Rawahi App</div>
+                <ul>
+                  <li><a href="#"><img src="front/images/app-store.png" alt=""></a></li>
+                  <li><a href="#"><img src="front/images/google-play.png" alt=""></a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">© 2020 Rawahi. ALL RIGHTS RESERVED</div>
+    </footer>
+    <div class="scroll-top grd-orange bs-orange"><span></span></div>
+
+    <script src="front/js/jquery-3.5.1.slim.min.js"></script>
+    <script src="front/js/popper.min.js"></script>
+    <script src="front/js/bootstrap.min.js"></script>
+    <script src="front/js/slick.min.js"></script>
+    <script src="front/js/custom.js"></script>
+    <script type="text/javascript">
+      $(document).ready(function(){
+        $('.fav-js').click(function(){
+          $(this).toggleClass('active');
+        });
+
+        $('.single-slider-for').slick({
+          slidesToShow: 1,
+          slidesToScroll: 1,
+          arrows: false,
+          dots: true,
+          fade: true,
+          rtl: true,
+          asNavFor: '.single-slider-nav'
+        });
+        $('.single-slider-nav').slick({
+          slidesToShow: 10,
+          slidesToScroll: 1,
+          asNavFor: '.single-slider-for',
+          arrows: false,
+          dots: false,
+          rtl: true,
+          centerMode: false,
+          centerPadding: '0',
+          focusOnSelect: true,
+          responsive: [
+            {
+              breakpoint: 1200,
+              settings: {
+                slidesToShow: 7
+              }
+            },
+            {
+              breakpoint: 992,
+              settings: {
+                slidesToShow: 5
+              }
+            },
+            {
+              breakpoint: 480,
+              settings: {
+                slidesToShow: 4
+              }
+            }
+          ]
+        });
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,156 @@
+html,
+body,
+*[dir="rtl"]{ direction: rtl; text-align: right;}
+.link-about{ margin-right: 20px;}
+.l-auto{ margin-right: auto;}
+.tr{ text-align: left;}
+
+.header-top .navbar-nav .dropdown{ border-right: 1px solid #cccccc; margin-right: 11px; padding-right: 20px;}
+.navbar .navbar-nav{ margin-right: auto;}
+.navbar .navbar-nav .nav-item-icon.first{ padding-right: 40px;}
+
+.form-group > label{ padding-right: 17px;}
+select.form-control,
+select.form-control.is-invalid,
+select.form-control.is-invalid:focus,
+.custom-select{ padding-left: 42px; background-position: 30px center;}
+.search-group.fci-right .form-control{ padding-left: 55px;}
+.search-group.fci-right.fci-clear .form-control{ padding-left: 68px;}
+.search-group.fci-right .fc-search-button{ left: 0; border-radius: 25px 0 0 25px; background-position: right 11px center;}
+.search-group.fci-right .fc-clear-button{ left: 52px;}
+.form-control.fci-left{ background-position: right 26px center; padding-right: 55px;}
+.form-control.fci-right{ background-position: 21px center; padding-left: 55px;}
+.form-group-select .chosen-container-single .chosen-single{ padding-right: 30px; padding-left: 42px; background-position: 30px center;}
+
+.checkbox-inline,
+.radio-inline{ padding-left: 18px;}
+.checkbox label.is-invalid ~ .invalid-feedback,
+.radio label.is-invalid ~ .invalid-feedback{ padding-right: 30px;}
+.checkbox .checkbox-label{ padding-right: 30px;}
+.checkbox .checkbox-label:before{ right: 0;}
+.checkbox .checkbox-label:after{ right: 0;}
+.ct-radio .ct-radio-label{ padding-right: 39px;}
+.ct-radio .ct-radio-label:before{ right: 0;}
+.ct-radio .ct-radio-label:after{ right: 0;}
+.ct-radio .ct-image-left .ct-image{ margin-left: 5px;}
+
+.breadcrumb .breadcrumb-item + .breadcrumb-item:before{ padding-left: 10px; padding-right: 0;}
+.breadcrumb .breadcrumb-item + .breadcrumb-item{ padding-right: 10px; padding-left: 0;}
+
+.modal .modal-header .close{ right: 0;}
+
+.section-home{ background-image: url(../images/home-bg-rtl.png); background-position: left top;}
+
+.rating-16 .rating-value{ margin-right: 6px;}
+.rating-16.items-13 .rating-value{ margin-right: 5px;}
+.rating-16 .btn{ margin-right: 16px;}
+
+.items-jobs .item-date{ padding-right: 26px; background: url(../images/icon-calendar.png) right center no-repeat;}
+.items-jobs .item-exp{ padding-right: 20px; margin-right: 20px; border-right: 1px solid #e6e6e6; line-height: 16px;}
+
+.btn-google .fab,
+.btn-facebook .fab{ margin-left: 8px;}
+.link-reset .icon{ margin-left: 8px;}
+.cat-item .icon-fav{ left: 6px;}
+
+.items-reviews{ padding-right: 65px;}
+.items-reviews .item-image{ right: 0;}
+.items-reviews .item-date{ margin-right: 20px;}
+.review-rating:not(:checked) > label{ float: left;}
+.pd-header .item-title{ padding-left: 115px;}
+.pd-header .pd-icons{ left: -6px;}
+.pd-header .item-price .offer-tag{ margin-right: 20px;}
+.spec-badge{ margin-left: 5px;}
+.spec-row .items-qty{ margin-left: 10px;}
+
+.cart-image-wrap{ padding-right: 94px;}
+.cart-image-wrap .item-image{ right: 0;}
+.items-cart .icon-right{ padding-left: 15px;}
+.items-cart .icon-right .item-delete{ left: -15px;}
+.fc-group-inset .form-control{ padding-left: 56px;}
+.fc-group-inset .fc-addon-right{ left: 0; padding: 18px 12px 18px 26px; border-radius: 25px 0 0 25px;}
+.fc-group-inset .fc-addon-right .icon{ transform: scaleX(-1);}
+.items-coupon .item-status{ left: 10px; padding: 3px 12px 5px 30px;}
+.items-coupon .item-status .icon{ left: 9px;}
+.icon-location-left{ padding-right: 29px; background-position: right 1px;}
+
+.items-my-order{ padding: 57px 20px 20px 56px;}
+.items-my-order .item-status{ right: 0; border-radius: 20px 0 0 20px;}
+.items-my-order .item-more{ left: 15px;}
+.items-my-order .item-more .dropdown-menu{ left: 0 !important; right: auto; transform: translate3d(0px, 0px, 0px) !important;}
+
+.items-track .item-status{ padding-right: 37px;}
+.items-track .item-status:before{ right: 0;}
+.items-track .item-status + .item-status:after{ right: 11px;}
+.btn.btn-track{ padding-right: 10px; padding-left: 26px;}
+.btn.btn-track:after{ left: 7px;}
+.btn.btn-track:before{ left: 11px;}
+
+.items-my-deals .item-status{ right: 0; border-radius: 20px 0 0 20px;}
+.items-my-deals:not(.r-deals) .item-name{ padding-left: 22px;}
+.items-my-deals .item-name .icon{ left: 0; transform: scaleX(-1);}
+.items-my-deals .item-answer .form-control,
+.items-my-deals .item-answer .form-control:focus{ padding-left: 60px;}
+.items-my-deals .item-answer button{ left: 0; padding: 0 12px 0 0; border-radius: 30px 0 0 30px;}
+.items-my-deals .item-answer button:hover{ padding-right: 18px;}
+.items-my-deals .item-answer button .icon{ transform: scaleX(-1);}
+
+.items-pcard .item-logo{ padding-left: 20px;}
+.items-pcard .item-radio{ left: 10px;}
+.items-pcard .item-name{ padding-left: 16px;}
+.items-pcard .item-more{ left: 20px;}
+
+.items-similar{ padding-right: 122px;}
+.items-similar .item-image{ right: 0;}
+.items-facility .item-name{ margin-left: 36px; background-position: right center;}
+.icon-wifi{ padding-right: 30px;}
+.icon-parking{ padding-right: 27px;}
+.icon-family{ padding-right: 33px;}
+.icon-restaurant{ padding-right: 39px;}
+.icon-no-smoking{ padding-right: 28px;}
+.icon-coffee-maker{ padding-right: 29px;}
+.icon-room-service{ padding-right: 31px;}
+
+.items-serve .item-wrap{ padding-right: 52px;}
+.items-serve .item-wrap .item-icon{ right: 0;}
+
+.items-menu-list .item-wrap{ padding-right: 67px; padding-left: 105px;}
+.items-menu-list .item-wrap .item-image{ right: 0;}
+.items-menu-list .item-wrap .items-qty{ left: 0;}
+.items-times-slot .item-time{ margin-left: 6px;}
+
+.footer .follow-us ul li a i{ margin-left: 8px;}
+.scroll-top{ left: 30px;}
+
+@media (max-width:991px){
+  .navbar .navbar-toggler{ margin-right: 8px;}
+  .items-menu-list .item-wrap .item-price{ text-align: right;}
+}
+@media (max-width:767px){
+  .header-top .navbar-nav .dropdown{ margin-right: 8px; padding-right: 16px;}
+  .scroll-top{ left: 20px;}
+  .pd-header .item-title{ padding-left: 95px;}
+  .items-reviews .item-date{ margin-right: 10px;}
+  .items-cart .icon-right{ padding-left: 25px;}
+  .items-cart .icon-right .item-delete{ left: -6px;}
+  .items-my-order{ padding: 56px 16px 16px;}
+}
+@media (max-width:320px){
+	.header-top .navbar-nav li:first-child{ padding-right: 0;}
+  .header-top .navbar-nav li:last-child{ padding-left: 0;}
+  .header-top .navbar-nav .dropdown{ margin-right: 2px; padding-right: 8px;}
+}
+@media (min-width:576px){
+  .tr-sm{ text-align: left;}
+  .l-sm-auto{ margin-right: auto;}
+}
+@media (min-width:768px){
+  .footer-subscribe .btn{ margin-right: 26px;}
+}
+@media (min-width:1200px){
+  .section-home .slide-image{ margin-left: -80px;}
+  .home-slider .slick-dots{ text-align: right;}
+  .items-coupon.lg .item-status{ left: 12px; padding: 5px 17px 7px 36px;}
+  .items-coupon.lg .item-status .icon{ left: 11px;}
+  .items-menu-list .item-wrap{ padding-left: 130px;}
+}

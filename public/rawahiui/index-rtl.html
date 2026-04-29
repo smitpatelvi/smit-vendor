@@ -1,0 +1,876 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <link rel="shortcut icon" href="front/images/favicon.ico" type="image/x-icon" />
+    <title>RaWahi</title>
+    <link rel="stylesheet" href="front/css/bootstrap.min.css">
+    <link rel="stylesheet" href="front/css/all.min.css">
+    <link rel="stylesheet" href="front/css/slick.css">
+    <link rel="stylesheet" href="front/css/slick-theme.css">
+    <link rel="stylesheet" href="front/css/style.css">
+    <link rel="stylesheet" href="front/css/style-rtl.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700;800&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+  </head>
+  <body dir="rtl">
+    <header class="header">
+      <div class="header-top">
+        <div class="container">
+          <div class="d-flex align-items-center justify-content-end">
+            <ul class="navbar-nav">
+              <li class="nav-item">
+                <a class="nav-link" href="javascript:void(0);">About Rawahi</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="javascript:void(0);">Help Center</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="javascript:void(0);">FAQ</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="javascript:void(0);" id="langDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Arabic</a>
+                <div class="dropdown-menu" aria-labelledby="langDropdown">
+                  <a class="dropdown-item" href="/">English</a>
+                  <a class="dropdown-item" href="/index-rtl.html">Arabic</a>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <nav class="navbar navbar-expand-lg navbar-light">
+        <div class="container">
+          <a class="navbar-logo" href="/"><img src="front/images/logo.png" alt=""></a>
+          <ul class="navbar-nav d-lg-none">
+            <li class="nav-item nav-item-icon">
+              <a class="nav-link" href="javascript:void(0);"><svg class="icon"><use xlink:href="front/images/nav-icons.svg#icon-search" /></svg></a>
+            </li>
+            <li class="nav-item nav-item-icon dropdown">
+              <a class="nav-link dropdown-toggle" href="javascript:void(0);" id="userDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><svg class="icon"><use xlink:href="front/images/nav-icons.svg#icon-user" /></svg></a>
+              <div class="dropdown-menu" aria-labelledby="userDropdown">
+                <a class="dropdown-item" href="/sign-in-rtl.html">Sign in</a>
+                <a class="dropdown-item" href="/sign-up-rtl.html">Sign up</a>
+              </div>
+            </li>
+            <li class="nav-item nav-item-icon">
+              <a class="nav-link" href="javascript:void(0);"><svg class="icon"><use xlink:href="front/images/nav-icons.svg#icon-cart" /></svg></a>
+            </li>
+          </ul>
+          <button class="navbar-toggler collapsed" type="button" data-toggle="collapse" data-target="#navbarToggleContent" aria-controls="navbarToggleContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="navbarToggleContent">
+            <ul class="navbar-nav">
+              <li class="nav-item">
+                <a class="nav-link" href="/discover-rtl.html">Discover</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="/nearby-rtl.html">Nearby</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="/deals-rtl.html">Deals</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="/stores-rtl.html">Stores</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="/services-rtl.html">Services</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="/malls-rtl.html">Malls</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="/restaurants-rtl.html">Food</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="/jobs-rtl.html">Jobs</a>
+              </li>
+              <li class="nav-item nav-item-icon first d-none d-lg-inline-block">
+                <a class="nav-link" href="javascript:void(0);"><svg class="icon"><use xlink:href="front/images/nav-icons.svg#icon-search" /></svg></a>
+              </li>
+              <li class="nav-item nav-item-icon dropdown d-none d-lg-inline-block">
+                <a class="nav-link dropdown-toggle" href="javascript:void(0);" id="userDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><svg class="icon"><use xlink:href="front/images/nav-icons.svg#icon-user" /></svg></a>
+                <div class="dropdown-menu" aria-labelledby="userDropdown">
+                  <a class="dropdown-item" href="/sign-in-rtl.html">Sign in</a>
+                  <a class="dropdown-item" href="/sign-up-rtl.html">Sign up</a>
+                </div>
+              </li>
+              <li class="nav-item nav-item-icon d-none d-lg-inline-block">
+                <a class="nav-link" href="javascript:void(0);"><svg class="icon"><use xlink:href="front/images/nav-icons.svg#icon-cart" /></svg></a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="main-content" role="main">
+      <section class="section-home">
+        <div class="home-slider slider-loading">
+          <div>
+            <div class="container">
+              <div class="row align-items-center">
+                <div class="col-12 col-md-6 col-xl-5">
+                  <div class="caption">
+                    <h1>Welcome to Rawahi</h1>
+                    <p>The largest e-commerce platform and services directory in Saudi Arabia</p>
+                    <button type="button" class="btn btn-primary mt-2">BUY NOW</button>
+                  </div>
+                </div>
+                <div class="col-12 col-md-6 col-xl-7">
+                  <div class="slide-image">
+                    <img src="front/images/home-slide-1.png" alt="" />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div>
+            <div class="container">
+              <div class="row align-items-center">
+                <div class="col-12 col-md-6 col-xl-5">
+                  <div class="caption">
+                    <h1>Welcome to Rawahi</h1>
+                    <p>The largest e-commerce platform and services directory in Saudi Arabia</p>
+                    <button type="button" class="btn btn-primary mt-2">BUY NOW</button>
+                  </div>
+                </div>
+                <div class="col-12 col-md-6 col-xl-7">
+                  <div class="slide-image">
+                    <img src="front/images/home-slide-1.png" alt="" />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div>
+            <div class="container">
+              <div class="row align-items-center">
+                <div class="col-12 col-md-6 col-xl-5">
+                  <div class="caption">
+                    <h1>Welcome to Rawahi</h1>
+                    <p>The largest e-commerce platform and services directory in Saudi Arabia</p>
+                    <button type="button" class="btn btn-primary mt-2">BUY NOW</button>
+                  </div>
+                </div>
+                <div class="col-12 col-md-6 col-xl-7">
+                  <div class="slide-image">
+                    <img src="front/images/home-slide-1.png" alt="" />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section-ecategories section-70 items-30">
+        <div class="container">
+          <div class="row">
+            <div class="col-12 col-lg-8">
+              <div class="h3">Explore Categories</div>
+              <div class="category-wrap">
+                <div class="item-col">
+                  <a class="items-category" href="javascript:void(0);">
+                    <div class="item-icon grd-red bs-red"><img src="front/images/ec-stores.png" alt="" /></div>
+                    <div class="item-name h5 mb-0">Stores</div>
+                  </a>
+                </div>
+                <div class="item-col">
+                  <a class="items-category" href="javascript:void(0);">
+                    <div class="item-icon grd-blue bs-blue"><img src="front/images/ec-services.png" alt="" /></div>
+                    <div class="item-name h5 mb-0">Services</div>
+                  </a>
+                </div>
+                <div class="item-col">
+                  <a class="items-category" href="javascript:void(0);">
+                    <div class="item-icon grd-green bs-green"><img src="front/images/ec-malls.png" alt="" /></div>
+                    <div class="item-name h5 mb-0">Malls</div>
+                  </a>
+                </div>
+                <div class="item-col">
+                  <a class="items-category" href="javascript:void(0);">
+                    <div class="item-icon grd-purple bs-purple"><img src="front/images/ec-food.png" alt="" /></div>
+                    <div class="item-name h5 mb-0">Food</div>
+                  </a>
+                </div>
+                <div class="item-col">
+                  <a class="items-category" href="javascript:void(0);">
+                    <div class="item-icon grd-grey bs-grey"><img src="front/images/ec-jobs.png" alt="" /></div>
+                    <div class="item-name h5 mb-0">Jobs</div>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-lg-4">
+              <div class="h3">Find Nearby</div>
+              <div class="mb-3">
+                <img src="front/images/map-nearby.png" alt="" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section-rstores bg-f8 section-70 items-30">
+        <div class="container">
+          <div class="h3">Recommended Stores</div>
+          <div class="rstores-slider slider-gap-9">
+            <div>
+              <a class="items-cat" href="javascript:void(0);">
+                <div class="item-image"><img src="front/images/amazon.png" alt="" /></div>
+                <div class="item-body">
+                  <div class="item-name h6">Amazon KSA</div>
+                  <div class="rating-16">
+                    <div class="rating-grey">
+                      <div class="rating-active" style="width: 80%;"></div>
+                    </div>
+                    <div class="rating-value">4.7</div>
+                  </div>
+                </div>
+              </a>
+            </div>
+            <div>
+              <a class="items-cat" href="javascript:void(0);">
+                <div class="item-image"><img src="front/images/noon.png" alt="" /></div>
+                <div class="item-body">
+                  <div class="item-name h6">Noon KSA</div>
+                  <div class="rating-16">
+                    <div class="rating-grey">
+                      <div class="rating-active" style="width: 80%;"></div>
+                    </div>
+                    <div class="rating-value">4.7</div>
+                  </div>
+                </div>
+              </a>
+            </div>
+            <div>
+              <a class="items-cat" href="javascript:void(0);">
+                <div class="item-image"><img src="front/images/souq.png" alt="" /></div>
+                <div class="item-body">
+                  <div class="item-name h6">Souq KSA</div>
+                  <div class="rating-16">
+                    <div class="rating-grey">
+                      <div class="rating-active" style="width: 80%;"></div>
+                    </div>
+                    <div class="rating-value">4.7</div>
+                  </div>
+                </div>
+              </a>
+            </div>
+            <div>
+              <a class="items-cat" href="javascript:void(0);">
+                <div class="item-image"><img src="front/images/namshi.png" alt="" /></div>
+                <div class="item-body">
+                  <div class="item-name h6">NAMSHI KSA</div>
+                  <div class="rating-16">
+                    <div class="rating-grey">
+                      <div class="rating-active" style="width: 80%;"></div>
+                    </div>
+                    <div class="rating-value">4.7</div>
+                  </div>
+                </div>
+              </a>
+            </div>
+            <div>
+              <a class="items-cat" href="javascript:void(0);">
+                <div class="item-image"><img src="front/images/max.png" alt="" /></div>
+                <div class="item-body">
+                  <div class="item-name h6">MAX Fashion</div>
+                  <div class="rating-16">
+                    <div class="rating-grey">
+                      <div class="rating-active" style="width: 80%;"></div>
+                    </div>
+                    <div class="rating-value">4.7</div>
+                  </div>
+                </div>
+              </a>
+            </div>
+            <div>
+              <a class="items-cat" href="javascript:void(0);">
+                <div class="item-image"><img src="front/images/extra.png" alt="" /></div>
+                <div class="item-body">
+                  <div class="item-name h6">extra KSA</div>
+                  <div class="rating-16">
+                    <div class="rating-grey">
+                      <div class="rating-active" style="width: 80%;"></div>
+                    </div>
+                    <div class="rating-value">4.7</div>
+                  </div>
+                </div>
+              </a>
+            </div>
+            <div>
+              <a class="items-cat" href="javascript:void(0);">
+                <div class="item-image"><img src="front/images/amazon.png" alt="" /></div>
+                <div class="item-body">
+                  <div class="item-name h6">Amazon KSA</div>
+                  <div class="rating-16">
+                    <div class="rating-grey">
+                      <div class="rating-active" style="width: 80%;"></div>
+                    </div>
+                    <div class="rating-value">4.7</div>
+                  </div>
+                </div>
+              </a>
+            </div>
+            <div>
+              <a class="items-cat" href="javascript:void(0);">
+                <div class="item-image"><img src="front/images/noon.png" alt="" /></div>
+                <div class="item-body">
+                  <div class="item-name h6">Noon KSA</div>
+                  <div class="rating-16">
+                    <div class="rating-grey">
+                      <div class="rating-active" style="width: 80%;"></div>
+                    </div>
+                    <div class="rating-value">4.7</div>
+                  </div>
+                </div>
+              </a>
+            </div>
+            <div>
+              <a class="items-cat" href="javascript:void(0);">
+                <div class="item-image"><img src="front/images/souq.png" alt="" /></div>
+                <div class="item-body">
+                  <div class="item-name h6">Souq KSA</div>
+                  <div class="rating-16">
+                    <div class="rating-grey">
+                      <div class="rating-active" style="width: 80%;"></div>
+                    </div>
+                    <div class="rating-value">4.7</div>
+                  </div>
+                </div>
+              </a>
+            </div>
+            <div>
+              <a class="items-cat" href="javascript:void(0);">
+                <div class="item-image"><img src="front/images/namshi.png" alt="" /></div>
+                <div class="item-body">
+                  <div class="item-name h6">NAMSHI KSA</div>
+                  <div class="rating-16">
+                    <div class="rating-grey">
+                      <div class="rating-active" style="width: 80%;"></div>
+                    </div>
+                    <div class="rating-value">4.7</div>
+                  </div>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section-rstores section-70 items-30">
+        <div class="container">
+          <div class="h3">Book Now with Rawahi</div>
+          <div class="rstores-slider slider-gap-9">
+            <div>
+              <a class="items-cat" href="javascript:void(0);">
+                <div class="item-image"><img src="front/images/braira.png" alt="" /></div>
+                <div class="item-body">
+                  <div class="item-name h6">Braira Hotels</div>
+                  <div class="rating-16">
+                    <div class="rating-grey">
+                      <div class="rating-active" style="width: 80%;"></div>
+                    </div>
+                    <div class="rating-value">4.7</div>
+                  </div>
+                </div>
+              </a>
+            </div>
+            <div>
+              <a class="items-cat" href="javascript:void(0);">
+                <div class="item-image"><img src="front/images/vog.png" alt="" /></div>
+                <div class="item-body">
+                  <div class="item-name h6">VOG Coiffure KSA</div>
+                  <div class="rating-16">
+                    <div class="rating-grey">
+                      <div class="rating-active" style="width: 80%;"></div>
+                    </div>
+                    <div class="rating-value">4.7</div>
+                  </div>
+                </div>
+              </a>
+            </div>
+            <div>
+              <a class="items-cat" href="javascript:void(0);">
+                <div class="item-image"><img src="front/images/budget.png" alt="" /></div>
+                <div class="item-body">
+                  <div class="item-name h6">Budget Saudi</div>
+                  <div class="rating-16">
+                    <div class="rating-grey">
+                      <div class="rating-active" style="width: 80%;"></div>
+                    </div>
+                    <div class="rating-value">4.7</div>
+                  </div>
+                </div>
+              </a>
+            </div>
+            <div>
+              <a class="items-cat" href="javascript:void(0);">
+                <div class="item-image"><img src="front/images/fitess.png" alt="" /></div>
+                <div class="item-body">
+                  <div class="item-name h6">Fitess Time</div>
+                  <div class="rating-16">
+                    <div class="rating-grey">
+                      <div class="rating-active" style="width: 80%;"></div>
+                    </div>
+                    <div class="rating-value">4.7</div>
+                  </div>
+                </div>
+              </a>
+            </div>
+            <div>
+              <a class="items-cat" href="javascript:void(0);">
+                <div class="item-image"><img src="front/images/pink.png" alt="" /></div>
+                <div class="item-body">
+                  <div class="item-name h6">Pink Mademoiselle</div>
+                  <div class="rating-16">
+                    <div class="rating-grey">
+                      <div class="rating-active" style="width: 80%;"></div>
+                    </div>
+                    <div class="rating-value">4.7</div>
+                  </div>
+                </div>
+              </a>
+            </div>
+            <div>
+              <a class="items-cat" href="javascript:void(0);">
+                <div class="item-image"><img src="front/images/jolie.png" alt="" /></div>
+                <div class="item-body">
+                  <div class="item-name h6">Jolie DAME</div>
+                  <div class="rating-16">
+                    <div class="rating-grey">
+                      <div class="rating-active" style="width: 80%;"></div>
+                    </div>
+                    <div class="rating-value">4.7</div>
+                  </div>
+                </div>
+              </a>
+            </div>
+            <div>
+              <a class="items-cat" href="javascript:void(0);">
+                <div class="item-image"><img src="front/images/braira.png" alt="" /></div>
+                <div class="item-body">
+                  <div class="item-name h6">Braira Hotels</div>
+                  <div class="rating-16">
+                    <div class="rating-grey">
+                      <div class="rating-active" style="width: 80%;"></div>
+                    </div>
+                    <div class="rating-value">4.7</div>
+                  </div>
+                </div>
+              </a>
+            </div>
+            <div>
+              <a class="items-cat" href="javascript:void(0);">
+                <div class="item-image"><img src="front/images/vog.png" alt="" /></div>
+                <div class="item-body">
+                  <div class="item-name h6">VOG Coiffure KSA</div>
+                  <div class="rating-16">
+                    <div class="rating-grey">
+                      <div class="rating-active" style="width: 80%;"></div>
+                    </div>
+                    <div class="rating-value">4.7</div>
+                  </div>
+                </div>
+              </a>
+            </div>
+            <div>
+              <a class="items-cat" href="javascript:void(0);">
+                <div class="item-image"><img src="front/images/budget.png" alt="" /></div>
+                <div class="item-body">
+                  <div class="item-name h6">Budget Saudi</div>
+                  <div class="rating-16">
+                    <div class="rating-grey">
+                      <div class="rating-active" style="width: 80%;"></div>
+                    </div>
+                    <div class="rating-value">4.7</div>
+                  </div>
+                </div>
+              </a>
+            </div>
+            <div>
+              <a class="items-cat" href="javascript:void(0);">
+                <div class="item-image"><img src="front/images/fitess.png" alt="" /></div>
+                <div class="item-body">
+                  <div class="item-name h6">Fitess Time</div>
+                  <div class="rating-16">
+                    <div class="rating-grey">
+                      <div class="rating-active" style="width: 80%;"></div>
+                    </div>
+                    <div class="rating-value">4.7</div>
+                  </div>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section-rstores bg-f8 section-70 items-30">
+        <div class="container">
+          <div class="h3">Recommended Restaurants</div>
+          <div class="rstores-slider slider-gap-9">
+            <div>
+              <a class="items-cat" href="javascript:void(0);">
+                <div class="item-image"><img src="front/images/restaurant-1.png" alt="" /></div>
+                <div class="item-body">
+                  <div class="item-name h6">Restaurant 1</div>
+                  <div class="rating-16">
+                    <div class="rating-grey">
+                      <div class="rating-active" style="width: 80%;"></div>
+                    </div>
+                    <div class="rating-value">4.7</div>
+                  </div>
+                </div>
+              </a>
+            </div>
+            <div>
+              <a class="items-cat" href="javascript:void(0);">
+                <div class="item-image"><img src="front/images/restaurant-2.png" alt="" /></div>
+                <div class="item-body">
+                  <div class="item-name h6">Restaurant 2</div>
+                  <div class="rating-16">
+                    <div class="rating-grey">
+                      <div class="rating-active" style="width: 80%;"></div>
+                    </div>
+                    <div class="rating-value">4.7</div>
+                  </div>
+                </div>
+              </a>
+            </div>
+            <div>
+              <a class="items-cat" href="javascript:void(0);">
+                <div class="item-image"><img src="front/images/restaurant-3.png" alt="" /></div>
+                <div class="item-body">
+                  <div class="item-name h6">Restaurant 3</div>
+                  <div class="rating-16">
+                    <div class="rating-grey">
+                      <div class="rating-active" style="width: 80%;"></div>
+                    </div>
+                    <div class="rating-value">4.7</div>
+                  </div>
+                </div>
+              </a>
+            </div>
+            <div>
+              <a class="items-cat" href="javascript:void(0);">
+                <div class="item-image"><img src="front/images/restaurant-4.png" alt="" /></div>
+                <div class="item-body">
+                  <div class="item-name h6">Restaurant 4</div>
+                  <div class="rating-16">
+                    <div class="rating-grey">
+                      <div class="rating-active" style="width: 80%;"></div>
+                    </div>
+                    <div class="rating-value">4.7</div>
+                  </div>
+                </div>
+              </a>
+            </div>
+            <div>
+              <a class="items-cat" href="javascript:void(0);">
+                <div class="item-image"><img src="front/images/restaurant-5.png" alt="" /></div>
+                <div class="item-body">
+                  <div class="item-name h6">Restaurant 5</div>
+                  <div class="rating-16">
+                    <div class="rating-grey">
+                      <div class="rating-active" style="width: 80%;"></div>
+                    </div>
+                    <div class="rating-value">4.7</div>
+                  </div>
+                </div>
+              </a>
+            </div>
+            <div>
+              <a class="items-cat" href="javascript:void(0);">
+                <div class="item-image"><img src="front/images/restaurant-6.png" alt="" /></div>
+                <div class="item-body">
+                  <div class="item-name h6">Restaurant 6</div>
+                  <div class="rating-16">
+                    <div class="rating-grey">
+                      <div class="rating-active" style="width: 80%;"></div>
+                    </div>
+                    <div class="rating-value">4.7</div>
+                  </div>
+                </div>
+              </a>
+            </div>
+            <div>
+              <a class="items-cat" href="javascript:void(0);">
+                <div class="item-image"><img src="front/images/restaurant-1.png" alt="" /></div>
+                <div class="item-body">
+                  <div class="item-name h6">Restaurant 7</div>
+                  <div class="rating-16">
+                    <div class="rating-grey">
+                      <div class="rating-active" style="width: 80%;"></div>
+                    </div>
+                    <div class="rating-value">4.7</div>
+                  </div>
+                </div>
+              </a>
+            </div>
+            <div>
+              <a class="items-cat" href="javascript:void(0);">
+                <div class="item-image"><img src="front/images/restaurant-2.png" alt="" /></div>
+                <div class="item-body">
+                  <div class="item-name h6">Restaurant 8</div>
+                  <div class="rating-16">
+                    <div class="rating-grey">
+                      <div class="rating-active" style="width: 80%;"></div>
+                    </div>
+                    <div class="rating-value">4.7</div>
+                  </div>
+                </div>
+              </a>
+            </div>
+            <div>
+              <a class="items-cat" href="javascript:void(0);">
+                <div class="item-image"><img src="front/images/restaurant-3.png" alt="" /></div>
+                <div class="item-body">
+                  <div class="item-name h6">Restaurant 9</div>
+                  <div class="rating-16">
+                    <div class="rating-grey">
+                      <div class="rating-active" style="width: 80%;"></div>
+                    </div>
+                    <div class="rating-value">4.7</div>
+                  </div>
+                </div>
+              </a>
+            </div>
+            <div>
+              <a class="items-cat" href="javascript:void(0);">
+                <div class="item-image"><img src="front/images/restaurant-4.png" alt="" /></div>
+                <div class="item-body">
+                  <div class="item-name h6">Restaurant 10</div>
+                  <div class="rating-16">
+                    <div class="rating-grey">
+                      <div class="rating-active" style="width: 80%;"></div>
+                    </div>
+                    <div class="rating-value">4.7</div>
+                  </div>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section-rstores section-70">
+        <div class="container">
+          <div class="h3 mb-2">Available jobs</div>
+          <div class="jobs-slider slider-gap-15">
+            <div>
+              <div class="items-jobs">
+                <div class="item-name h6">Senior UX/UI Designer</div>
+                <div class="item-company">United IT Co. <span class="badge ml-2">Riyadh</span></div>
+                <div class="item-date-exp">
+                  <div class="item-date">03 June 2020</div>
+                  <div class="item-exp">Exp: 5-7 years</div>
+                </div>
+              </div>
+            </div>
+            <div>
+              <div class="items-jobs">
+                <div class="item-name h6">Senior UX/UI Designer</div>
+                <div class="item-company">United IT Co. <span class="badge ml-2">Riyadh</span></div>
+                <div class="item-date-exp">
+                  <div class="item-date">03 June 2020</div>
+                  <div class="item-exp">Exp: 5-7 years</div>
+                </div>
+              </div>
+            </div>
+            <div>
+              <div class="items-jobs">
+                <div class="item-name h6">Senior UX/UI Designer</div>
+                <div class="item-company">United IT Co. <span class="badge ml-2">Riyadh</span></div>
+                <div class="item-date-exp">
+                  <div class="item-date">03 June 2020</div>
+                  <div class="item-exp">Exp: 5-7 years</div>
+                </div>
+              </div>
+            </div>
+            <div>
+              <div class="items-jobs">
+                <div class="item-name h6">Senior UX/UI Designer</div>
+                <div class="item-company">United IT Co. <span class="badge ml-2">Riyadh</span></div>
+                <div class="item-date-exp">
+                  <div class="item-date">03 June 2020</div>
+                  <div class="item-exp">Exp: 5-7 years</div>
+                </div>
+              </div>
+            </div>
+            <div>
+              <div class="items-jobs">
+                <div class="item-name h6">Senior UX/UI Designer</div>
+                <div class="item-company">United IT Co. <span class="badge ml-2">Riyadh</span></div>
+                <div class="item-date-exp">
+                  <div class="item-date">03 June 2020</div>
+                  <div class="item-exp">Exp: 5-7 years</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-subscribe">
+          <div class="row justify-content-center">
+            <div class="col-11 col-sm-10 col-xl-8">
+              <div class="h2 text-center">Get special offers in your inbox</div>
+              <div class="form-group">
+                <input type="text" class="form-control" name="subscribe_email" placeholder="Enter your email address here" />
+                <button type="button" class="btn btn-primary">SUBSCRIBE</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-top">
+        <div class="container">
+          <div class="row">
+            <div class="col-12 col-lg-4 pb-4 pb-lg-0">
+              <div class="f-about">
+                <div class="f-title">Rawahi</div>
+                <p>Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore.</p>
+                <a href="#">Read more about us</a>
+              </div>
+            </div>
+            <div class="col-6 col-md-3 col-lg-2 pb-4 pb-md-0">
+              <div class="customer-services">
+                <div class="f-title">Customer Services</div>
+                <ul>
+                  <li><a href="#">Privacy Policy</a></li>
+                  <li><a href="#">Terms of services</a></li>
+                  <li><a href="#">FAQ</a></li>
+                  <li><a href="#">Help Center</a></li>
+                </ul>
+              </div>
+            </div>
+            <div class="col-6 col-md-3 col-lg-2 px-xl-4 pb-4 pb-md-0">
+              <div class="quick-links">
+                <div class="f-title">Quick Links</div>
+                <ul>
+                  <li><a href="#">Discover</a></li>
+                  <li><a href="#">Nearby</a></li>
+                  <li><a href="#">Deals</a></li>
+                  <li><a href="#">Stores</a></li>
+                  <li><a href="#">Malls</a></li>
+                  <li><a href="#">Services</a></li>
+                  <li><a href="#">Food</a></li>
+                  <li><a href="#">Jobs</a></li>
+                </ul>
+              </div>
+            </div>
+            <div class="col-6 col-md-3 col-lg-2">
+              <div class="follow-us">
+                <div class="f-title">Follow us</div>
+                <ul>
+                  <li><a href="#"><i class="fab fa-facebook-f"></i> Facebook</a></li>
+                  <li><a href="#"><i class="fab fa-twitter"></i> Twitter</a></li>
+                  <li><a href="#"><i class="fab fa-instagram"></i> Instagram</a></li>
+                  <li><a href="#"><i class="fab fa-linkedin-in"></i> LinkedIn</a></li>
+                </ul>
+              </div>
+            </div>
+            <div class="col-6 col-md-3 col-lg-2">
+              <div class="get-app">
+                <div class="f-title">Get Rawahi App</div>
+                <ul>
+                  <li><a href="#"><img src="front/images/app-store.png" alt=""></a></li>
+                  <li><a href="#"><img src="front/images/google-play.png" alt=""></a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">© 2020 Rawahi. ALL RIGHTS RESERVED</div>
+    </footer>
+    <div class="scroll-top grd-orange bs-orange"><span></span></div>
+
+    <script src="front/js/jquery-3.5.1.slim.min.js"></script>
+    <script src="front/js/popper.min.js"></script>
+    <script src="front/js/bootstrap.min.js"></script>
+    <script src="front/js/slick.min.js"></script>
+    <script src="front/js/chosen.jquery.min.js"></script>
+    <script src="front/js/custom.js"></script>
+    <script type="text/javascript">
+      $(document).ready(function(){
+        $(".select-dropdown").chosen({disable_search_threshold: 10});
+
+        $('.home-slider').slick({
+          slidesToShow: 1,
+          slidesToScroll: 1,
+          autoplay: true,
+          autoplaySpeed:3000,
+          dots: true,
+          arrows: false,
+          pauseOnHover: false,
+          rtl: true,
+          infinite: true
+        });
+        $('.rstores-slider').slick({
+          slidesToShow: 6,
+          slidesToScroll: 1,
+          autoplay: true,
+          autoplaySpeed:3000,
+          dots: true,
+          arrows: false,
+          rtl: true,
+          infinite: true,
+          responsive: [
+            {
+              breakpoint: 1200,
+              settings: {
+                slidesToShow: 5
+              }
+            },
+            {
+              breakpoint: 992,
+              settings: {
+                slidesToShow: 4
+              }
+            },
+            {
+              breakpoint: 768,
+              settings: {
+                slidesToShow: 3
+              }
+            },
+            {
+              breakpoint: 576,
+              settings: {
+                slidesToShow: 2
+              }
+            }
+          ]
+        });
+        $('.jobs-slider').slick({
+          slidesToShow: 3,
+          slidesToScroll: 1,
+          autoplay: true,
+          autoplaySpeed:3000,
+          dots: true,
+          arrows: false,
+          rtl: true,
+          infinite: true,
+          responsive: [
+            {
+              breakpoint: 992,
+              settings: {
+                slidesToShow: 2
+              }
+            },
+            {
+              breakpoint: 576,
+              settings: {
+                slidesToShow: 1
+              }
+            }
+          ]
+        });
+      });
+    </script>
+  </body>
+</html>
